@@ -1,0 +1,2046 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Tooth Story Dental Clinic - Best Dental Care in Electronic City, Bengaluru</title>
+    <meta name="description" content="Tooth Story Dental Clinic - Premium dental care in Bengaluru. 5-star rated, experienced doctors, affordable prices, root canal, extractions & more.">
+
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <style>
+        :root {
+            --primary: #00a8ff;
+            --primary-dark: #0077b6;
+            --accent: #ff6b6b;
+            --bg: #f5f9ff;
+            --text-dark: #1b1e28;
+            --text-light: #6f7a8a;
+            --card-bg: #ffffff;
+            --radius-lg: 20px;
+            --radius-md: 14px;
+            --shadow-soft: 0 14px 50px rgba(15, 35, 52, 0.12);
+            --shadow-subtle: 0 8px 30px rgba(15, 35, 52, 0.08);
+            --transition-fast: 0.25s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Poppins", sans-serif;
+            line-height: 1.6;
+            background: radial-gradient(circle at top left, #e0f3ff 0, #f5f9ff 40%, #ffffff 100%);
+            color: var(--text-dark);
+            overflow-x: hidden;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 0 1.25rem;
+        }
+
+        .section {
+            padding: 6rem 0;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-header h2 {
+            font-size: 2.1rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .section-header p {
+            color: var(--text-light);
+            font-size: 0.98rem;
+        }
+
+        .pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            padding: 0.25rem 0.9rem;
+            border-radius: 999px;
+            font-size: 0.75rem;
+            font-weight: 500;
+            letter-spacing: 0.03em;
+            text-transform: uppercase;
+            border: 1px solid rgba(0, 168, 255, 0.18);
+            background: rgba(255, 255, 255, 0.6);
+            color: var(--primary-dark);
+        }
+
+        /* NAVBAR */
+        .navbar {
+            position: fixed;
+            top: 0;
+            z-index: 1000;
+            width: 100%;
+            backdrop-filter: blur(18px);
+            background: rgba(245, 249, 255, 0.85);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+        }
+
+        .nav-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0.75rem 1.25rem;
+            max-width: 1140px;
+            margin: 0 auto;
+        }
+
+        .nav-left {
+            display: flex;
+            align-items: center;
+            gap: 0.65rem;
+        }
+
+        .nav-logo-icon {
+            width: 38px;
+            height: 38px;
+            border-radius: 16px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: conic-gradient(from 210deg, #00a8ff, #4dd0ff, #ffffff, #00a8ff);
+            box-shadow: 0 8px 24px rgba(0, 168, 255, 0.4);
+            color: #ffffff;
+        }
+
+        .nav-logo-icon i {
+            font-size: 1.25rem;
+        }
+
+        .nav-brand {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .nav-brand span:first-child {
+            font-size: 1.05rem;
+            font-weight: 700;
+            letter-spacing: 0.02em;
+        }
+
+        .nav-brand span:last-child {
+            font-size: 0.7rem;
+            color: var(--text-light);
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 1.4rem;
+            list-style: none;
+        }
+
+        .nav-link {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            position: relative;
+            padding-bottom: 0.1rem;
+        }
+
+        .nav-link::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -0.2rem;
+            width: 0;
+            height: 2px;
+            border-radius: 999px;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            transition: width var(--transition-fast);
+        }
+
+        .nav-link:hover {
+            color: var(--text-dark);
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .nav-cta {
+            display: flex;
+            align-items: center;
+            gap: 0.65rem;
+        }
+
+        /* desktop nav CTA: only WhatsApp (per request) */
+        .nav-cta .nav-call {
+            display: none;
+        }
+
+        .btn-primary {
+            border-radius: 999px;
+            padding: 0.45rem 1.2rem;
+            font-size: 0.8rem;
+            font-weight: 500;
+            border: none;
+            cursor: pointer;
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: #ffffff;
+            box-shadow: 0 8px 26px rgba(0, 122, 204, 0.35);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        .btn-primary i {
+            font-size: 0.8rem;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 12px 32px rgba(0, 118, 204, 0.45);
+        }
+
+        .btn-secondary {
+            border-radius: 999px;
+            padding: 0.45rem 1.15rem;
+            font-size: 0.8rem;
+            font-weight: 500;
+            border: 1px solid rgba(0, 168, 255, 0.25);
+            cursor: pointer;
+            background: rgba(255, 255, 255, 0.85);
+            color: var(--primary-dark);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        .btn-secondary:hover {
+            background: #ffffff;
+            box-shadow: var(--shadow-subtle);
+        }
+
+        .btn-whatsapp {
+            border-radius: 999px;
+            padding: 0.45rem 1.15rem;
+            font-size: 0.8rem;
+            font-weight: 500;
+            border: none;
+            cursor: pointer;
+            background: #22c55e;
+            color: #ffffff;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            box-shadow: 0 10px 26px rgba(34, 197, 94, 0.4);
+        }
+
+        .btn-whatsapp:hover {
+            background: #16a34a;
+            transform: translateY(-1px);
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+        }
+
+        .hamburger span {
+            width: 20px;
+            height: 2px;
+            border-radius: 999px;
+            background: var(--text-dark);
+            transition: var(--transition-fast);
+        }
+
+        /* HERO */
+        .hero {
+            padding-top: 5.6rem;
+            padding-bottom: 4.5rem;
+        }
+
+        .hero-inner {
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 1.5rem 1.25rem 0;
+            display: grid;
+            grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+            gap: 2rem;
+            align-items: center;
+        }
+
+        /* Small banner image at top of hero */
+        .hero-banner {
+            width: 100%;
+            max-width: 520px;
+            border-radius: 20px;
+            overflow: hidden;
+            margin-bottom: 1.2rem;
+            box-shadow: var(--shadow-subtle);
+        }
+
+        .hero-banner img {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+        }
+
+        .hero-left {
+            position: relative;
+        }
+
+        .hero-pill-row {
+            margin-bottom: 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            flex-wrap: wrap;
+        }
+
+        .hero-pill-row .rating-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: rgba(0, 191, 99, 0.08);
+            color: #059669;
+            border-radius: 999px;
+            padding: 0.25rem 0.8rem;
+            font-size: 0.7rem;
+            font-weight: 500;
+        }
+
+        .hero-pill-row .rating-pill i {
+            color: #059669;
+        }
+
+        .hero-title {
+            font-size: 2.5rem;
+            line-height: 1.15;
+            margin-bottom: 0.7rem;
+            letter-spacing: 0.01em;
+        }
+
+        .hero-title span {
+            background: linear-gradient(120deg, var(--primary), var(--accent));
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        .hero-subtitle {
+            font-size: 0.98rem;
+            color: var(--text-light);
+            max-width: 430px;
+            margin-bottom: 1.6rem;
+        }
+
+        .hero-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-bottom: 1.8rem;
+        }
+
+        .hero-badge {
+            padding: 0.6rem 0.9rem;
+            border-radius: var(--radius-lg);
+            background: rgba(255, 255, 255, 0.85);
+            border: 1px solid rgba(0, 0, 0, 0.04);
+            box-shadow: var(--shadow-subtle);
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .hero-badge-number {
+            font-size: 1.2rem;
+            font-weight: 700;
+        }
+
+        .hero-badge-label {
+            font-size: 0.78rem;
+            color: var(--text-light);
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .hero-note {
+            font-size: 0.78rem;
+            color: var(--text-light);
+        }
+
+        .hero-note i {
+            color: #10b981;
+        }
+
+        .hero-right {
+            position: relative;
+            display: flex;
+            justify-content: center;
+        }
+
+        .hero-card {
+            width: 100%;
+            max-width: 380px;
+            background: rgba(255, 255, 255, 0.96);
+            box-shadow: var(--shadow-soft);
+            border-radius: 26px;
+            padding: 1.4rem 1.3rem 1.3rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 0.7rem;
+        }
+
+        .hero-doc {
+            display: flex;
+            align-items: center;
+            gap: 0.7rem;
+        }
+
+        .hero-doc-avatar {
+            width: 42px;
+            height: 42px;
+            border-radius: 999px;
+            background: linear-gradient(135deg, var(--primary), #4dd0ff);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #ffffff;
+            font-weight: 600;
+            font-size: 1rem;
+        }
+
+        .hero-doc-info span:first-child {
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        .hero-doc-info span:last-child {
+            font-size: 0.7rem;
+            color: var(--text-light);
+        }
+
+        .hero-badge-tag {
+            font-size: 0.7rem;
+            padding: 0.2rem 0.7rem;
+            border-radius: 999px;
+            background: rgba(22, 163, 74, 0.09);
+            color: #07935a;
+            font-weight: 500;
+        }
+
+        .hero-card-body {
+            margin: 0.6rem 0 0.9rem;
+            border-radius: 18px;
+            padding: 0.9rem 0.85rem;
+            background: #f5f9ff;
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 0.9rem;
+        }
+
+        .hero-metric {
+            display: flex;
+            flex-direction: column;
+            gap: 0.2rem;
+        }
+
+        .hero-metric-label {
+            font-size: 0.7rem;
+            color: var(--text-light);
+        }
+
+        .hero-metric-value {
+            font-size: 0.95rem;
+            font-weight: 600;
+        }
+
+        .hero-metric-value i {
+            color: #fbbf24;
+        }
+
+        .hero-card-footer {
+            display: flex;
+            flex-direction: column;
+            gap: 0.7rem;
+        }
+
+        .hero-quickline {
+            font-size: 0.75rem;
+            color: var(--text-light);
+        }
+
+        .hero-timing {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.72rem;
+        }
+
+        .hero-timing span {
+            color: var(--text-light);
+        }
+
+        .hero-timing strong {
+            font-size: 0.76rem;
+        }
+
+        .hero-floating-card {
+            position: absolute;
+            left: -20px;
+            bottom: -24px;
+            width: 170px;
+            border-radius: 18px;
+            background: #ffffff;
+            box-shadow: var(--shadow-subtle);
+            padding: 0.6rem 0.7rem;
+            font-size: 0.72rem;
+        }
+
+        .hero-floating-card strong {
+            display: block;
+            margin-bottom: 0.15rem;
+        }
+
+        /* ABOUT */
+        .about-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .about-copy h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.6rem;
+        }
+
+        .about-copy p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            margin-bottom: 1.3rem;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 0.85rem;
+        }
+
+        .feature-card {
+            background: #ffffff;
+            border-radius: var(--radius-md);
+            padding: 0.75rem 0.75rem;
+            display: flex;
+            align-items: flex-start;
+            gap: 0.6rem;
+            box-shadow: var(--shadow-subtle);
+        }
+
+        .feature-icon {
+            width: 32px;
+            height: 32px;
+            border-radius: 999px;
+            background: rgba(0, 168, 255, 0.08);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+        }
+
+        .feature-card h4 {
+            font-size: 0.9rem;
+            margin-bottom: 0.1rem;
+        }
+
+        .feature-card p {
+            font-size: 0.78rem;
+            color: var(--text-light);
+            margin: 0;
+        }
+
+        .about-side {
+            position: relative;
+        }
+
+        .about-card {
+            border-radius: 24px;
+            background: linear-gradient(150deg, #ffffff, #e0f3ff);
+            box-shadow: var(--shadow-soft);
+            padding: 1rem 1rem 0.9rem;
+        }
+
+        .about-stats {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 0.8rem;
+            margin-top: 0.8rem;
+        }
+
+        .about-stat {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 18px;
+            padding: 0.55rem 0.7rem;
+            font-size: 0.78rem;
+        }
+
+        .about-stat strong {
+            display: block;
+            font-size: 1.1rem;
+        }
+
+        /* SERVICES */
+        .services {
+            background: #ffffff;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 1rem;
+        }
+
+        .service-card {
+            border-radius: var(--radius-md);
+            background: #f5f9ff;
+            padding: 1rem 0.9rem;
+            box-shadow: 0 0 0 rgba(0, 0, 0, 0);
+            border: 1px solid rgba(0, 0, 0, 0.03);
+            transition: transform var(--transition-fast), box-shadow var(--transition-fast), background var(--transition-fast), border var(--transition-fast);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at top left, rgba(0, 168, 255, 0.18), transparent 60%);
+            opacity: 0;
+            transition: opacity var(--transition-fast);
+        }
+
+        .service-card-inner {
+            position: relative;
+            z-index: 1;
+        }
+
+        .service-icon {
+            width: 34px;
+            height: 34px;
+            border-radius: 14px;
+            background: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.06);
+            margin-bottom: 0.6rem;
+        }
+
+        .service-card h3 {
+            font-size: 0.96rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .service-card p {
+            font-size: 0.78rem;
+            color: var(--text-light);
+            margin-bottom: 0.5rem;
+        }
+
+        .service-tag {
+            font-size: 0.7rem;
+            padding: 0.18rem 0.65rem;
+            border-radius: 999px;
+            background: rgba(255, 107, 107, 0.06);
+            color: var(--accent);
+            display: inline-block;
+        }
+
+        .service-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-soft);
+            background: #ffffff;
+            border-color: rgba(0, 168, 255, 0.2);
+        }
+
+        .service-card:hover::before {
+            opacity: 1;
+        }
+
+        /* GALLERY */
+        .gallery {
+            background: var(--bg);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 1.1rem;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow-subtle);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(0, 24, 52, 0.7), transparent 55%);
+            color: #ffffff;
+            display: flex;
+            align-items: flex-end;
+            padding: 0.9rem;
+            font-size: 0.86rem;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+
+        /* REVIEWS */
+        .reviews {
+            background: #ffffff;
+        }
+
+        .reviews-layout {
+            display: grid;
+            grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.3fr);
+            gap: 2rem;
+            align-items: flex-start;
+        }
+
+        .rating-card {
+            border-radius: 24px;
+            background: linear-gradient(145deg, var(--primary-dark), #00c1ff);
+            color: #ffffff;
+            padding: 1.2rem 1.1rem 1.1rem;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .rating-number {
+            font-size: 2.4rem;
+            font-weight: 700;
+        }
+
+        .rating-stars {
+            margin: 0.35rem 0;
+            color: #fbbf24;
+        }
+
+        .rating-text {
+            font-size: 0.8rem;
+            opacity: 0.9;
+        }
+
+        .rating-breakdown {
+            margin-top: 0.9rem;
+            font-size: 0.76rem;
+        }
+
+        .rating-row {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 0.32rem;
+        }
+
+        .rating-row span:first-child {
+            width: 40px;
+        }
+
+        .rating-bar-track {
+            flex: 1;
+            height: 5px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.25);
+            overflow: hidden;
+        }
+
+        .rating-bar-fill {
+            height: 100%;
+            border-radius: 999px;
+            background: #fbbf24;
+        }
+
+        .rating-row span:last-child {
+            width: 26px;
+            text-align: right;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 0.9rem;
+        }
+
+        .testimonial-card {
+            background: #f5f9ff;
+            border-radius: 18px;
+            padding: 0.85rem 0.85rem;
+            box-shadow: var(--shadow-subtle);
+            position: relative;
+        }
+
+        .testimonial-stars {
+            color: #fbbf24;
+            font-size: 0.78rem;
+            margin-bottom: 0.35rem;
+        }
+
+        .testimonial-text {
+            font-size: 0.8rem;
+            color: var(--text-dark);
+            margin-bottom: 0.5rem;
+        }
+
+        .testimonial-author {
+            font-size: 0.76rem;
+            color: var(--text-light);
+        }
+
+        /* APPOINTMENT & CONTACT */
+        .appointment {
+            background: var(--bg);
+        }
+
+        .appointment-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+            gap: 2rem;
+            align-items: flex-start;
+        }
+
+        .appointment-card {
+            background: #ffffff;
+            border-radius: 24px;
+            box-shadow: var(--shadow-soft);
+            padding: 1.2rem 1.1rem;
+        }
+
+        .appointment-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 0.85rem;
+        }
+
+        .appointment-form {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 0.75rem;
+        }
+
+        .appointment-form .full {
+            grid-column: 1 / -1;
+        }
+
+        .field-label {
+            display: block;
+            font-size: 0.78rem;
+            margin-bottom: 0.2rem;
+        }
+
+        .field-input,
+        .field-select,
+        .field-textarea {
+            width: 100%;
+            border-radius: 12px;
+            border: 1px solid rgba(148, 163, 184, 0.45);
+            padding: 0.55rem 0.65rem;
+            font-family: inherit;
+            font-size: 0.8rem;
+            outline: none;
+            background: #f9fbff;
+        }
+
+        .field-input:focus,
+        .field-select:focus,
+        .field-textarea:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(0, 168, 255, 0.18);
+            background: #ffffff;
+        }
+
+        .field-textarea {
+            min-height: 80px;
+            resize: vertical;
+        }
+
+        .appointment-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 0.8rem;
+            font-size: 0.76rem;
+            color: var(--text-light);
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .contact-card {
+            background: #ffffff;
+            border-radius: 24px;
+            padding: 1.1rem;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .contact-row {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.7rem;
+            margin-bottom: 0.7rem;
+            font-size: 0.8rem;
+        }
+
+        .contact-icon {
+            width: 30px;
+            height: 30px;
+            border-radius: 999px;
+            background: #f5f9ff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+        }
+
+        .contact-row h4 {
+            font-size: 0.85rem;
+            margin-bottom: 0.1rem;
+        }
+
+        .contact-row p {
+            color: var(--text-light);
+            margin: 0;
+        }
+
+        .contact-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            margin-top: 0.7rem;
+        }
+
+        /* FOOTER */
+        .footer {
+            background: #0b1727;
+            color: #d1d5db;
+            padding: 2.2rem 0 1.4rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1.3fr 1.3fr;
+            gap: 1.6rem;
+            font-size: 0.8rem;
+        }
+
+        .footer-brand {
+            display: flex;
+            gap: 0.75rem;
+            align-items: flex-start;
+        }
+
+        .footer-brand .nav-logo-icon {
+            box-shadow: none;
+        }
+
+        .footer-brand p {
+            margin-top: 0.3rem;
+            color: #9ca3af;
+        }
+
+        .footer h4 {
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .footer ul {
+            list-style: none;
+        }
+
+        .footer li {
+            margin-bottom: 0.3rem;
+        }
+
+        .footer a {
+            color: #9ca3af;
+            font-size: 0.8rem;
+        }
+
+        .footer a:hover {
+            color: #e5e7eb;
+        }
+
+        .footer-bottom {
+            margin-top: 1.2rem;
+            border-top: 1px solid rgba(55, 65, 81, 0.7);
+            padding-top: 0.7rem;
+            font-size: 0.75rem;
+            display: flex;
+            justify-content: space-between;
+            color: #6b7280;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        /* Simple animation-on-scroll */
+        .fade-up {
+            opacity: 0;
+            transform: translateY(18px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .fade-up.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 992px) {
+            .hero-inner {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            .hero-right {
+                order: -1;
+            }
+
+            .services-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .gallery-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .reviews-layout {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            .appointment-grid {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            /* About: stack to one column cleanly on tablet/mobile */
+            .about-grid {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            .about-side {
+                order: -1; /* card first, text below for better visual on mobile/tablet */
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-inner {
+                padding-inline: 1rem;
+            }
+
+            .nav-menu,
+            .nav-cta {
+                display: none;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
+            .nav-menu-mobile {
+                position: fixed;
+                top: 3.3rem;
+                left: 0;
+                right: 0;
+                background: rgba(245, 249, 255, 0.98);
+                backdrop-filter: blur(16px);
+                padding: 0.75rem 1.1rem 1rem;
+                box-shadow: 0 10px 30px rgba(15, 23, 42, 0.2);
+            }
+
+            .nav-menu-mobile ul {
+                list-style: none;
+                display: flex;
+                flex-direction: column;
+                gap: 0.65rem;
+            }
+
+            .nav-menu-mobile .nav-link {
+                font-size: 0.9rem;
+            }
+
+            /* mobile menu: remove call & WhatsApp options (per request) */
+            .nav-menu-mobile .nav-cta {
+                display: none;
+            }
+
+            .hero {
+                padding-top: 4.5rem;
+            }
+
+            .hero-title {
+                font-size: 2.1rem;
+            }
+
+            .services-grid {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            .gallery-grid {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            .testimonials-grid {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            .appointment-form {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            .footer-grid {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-inner {
+                padding-inline: 1rem;
+            }
+
+            .section-header h2 {
+                font-size: 1.7rem;
+            }
+
+            .hero-badges,
+            .hero-actions {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .hero-badge {
+                width: 100%;
+            }
+
+            .btn-primary,
+            .btn-secondary,
+            .btn-whatsapp {
+                justify-content: center;
+                width: 100%;
+            }
+
+            .hero-floating-card {
+                position: static;
+                margin-top: 0.7rem;
+                width: 100%;
+            }
+
+            .hero-card {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="nav-inner">
+            <div class="nav-left">
+                <div class="nav-logo-icon">
+                    <i class="fas fa-tooth"></i>
+                </div>
+                <div class="nav-brand">
+                    <span>Tooth Story</span>
+                    <span>Dental Clinic · Electronic City</span>
+                </div>
+            </div>
+
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#reviews" class="nav-link">Reviews</a></li>
+                <li><a href="#appointment" class="nav-link">Contact</a></li>
+            </ul>
+
+            <!-- Desktop: only WhatsApp button -->
+            <div class="nav-cta">
+                <a href="https://wa.me/919036940356?text=Hi, I'd like to book an appointment" target="_blank" class="btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>WhatsApp</span>
+                </a>
+            </div>
+
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+
+        <!-- MOBILE MENU -->
+        <div id="mobileMenu" class="nav-menu-mobile" style="display:none;">
+            <ul>
+                <li><a href="#home" class="nav-link mobile-link">Home</a></li>
+                <li><a href="#about" class="nav-link mobile-link">About</a></li>
+                <li><a href="#services" class="nav-link mobile-link">Services</a></li>
+                <li><a href="#gallery" class="nav-link mobile-link">Gallery</a></li>
+                <li><a href="#reviews" class="nav-link mobile-link">Reviews</a></li>
+                <li><a href="#appointment" class="nav-link mobile-link">Contact</a></li>
+            </ul>
+            <!-- per request: NO call or WhatsApp buttons here on mobile -->
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <main id="home" class="hero">
+        <div class="hero-inner">
+            <div class="hero-right fade-up">
+                <div class="hero-card">
+                    <div class="hero-card-header">
+                        <div class="hero-doc">
+                            <div class="hero-doc-avatar">
+                                <i class="fas fa-user-md"></i>
+                            </div>
+                            <div class="hero-doc-info">
+                                <span>Dr. Tooth Story</span>
+                                <span>BDS, MDS · 10+ yrs experience</span>
+                            </div>
+                        </div>
+                        <span class="hero-badge-tag">5.0 ★ Rated</span>
+                    </div>
+
+                    <div class="hero-card-body">
+                        <div class="hero-metric">
+                            <span class="hero-metric-label">Google Rating</span>
+                            <span class="hero-metric-value">5.0 <i class="fas fa-star"></i></span>
+                        </div>
+                        <div class="hero-metric">
+                            <span class="hero-metric-label">Reviews</span>
+                            <span class="hero-metric-value">391+</span>
+                        </div>
+                        <div class="hero-metric">
+                            <span class="hero-metric-label">Patients Served</span>
+                            <span class="hero-metric-value">2,000+</span>
+                        </div>
+                        <div class="hero-metric">
+                            <span class="hero-metric-label">Treatment Success</span>
+                            <span class="hero-metric-value">100%</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-card-footer">
+                        <p class="hero-quickline">
+                            From painless root canals to smile makeovers, we keep Electronic City smiling with gentle, modern dental care.
+                        </p>
+                        <div class="hero-timing">
+                            <span>Today’s timings</span>
+                            <strong>10:00 AM – 9:00 PM</strong>
+                        </div>
+                    </div>
+
+                    <div class="hero-floating-card">
+                        <strong>Same‑day appointments</strong>
+                        <span>Limited emergency slots available daily. Call or WhatsApp now to reserve your visit.</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-left fade-up">
+                <div class="hero-banner">
+                    <img src="https://images.unsplash.com/photo-1527613426441-4da17471b66d?auto=format&fit=crop&w=1000&q=80" alt="Dental care banner" />
+                </div>
+
+                <div class="hero-pill-row">
+                    <span class="pill">
+                        <i class="fas fa-location-dot"></i>
+                        Electronic City · Bengaluru
+                    </span>
+                    <span class="rating-pill">
+                        <i class="fas fa-star"></i>
+                        5.0 / 391 Google reviews
+                    </span>
+                </div>
+
+                <h1 class="hero-title">
+                    Your Smile, <span>Our Story</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Tooth Story Dental Clinic brings painless, premium dental care to the heart of Electronic City with advanced technology, friendly doctors, and transparent pricing.
+                </p>
+
+                <div class="hero-badges">
+                    <div class="hero-badge">
+                        <div>
+                            <div class="hero-badge-number">59+</div>
+                            <div class="hero-badge-label">Root Canal Treatments</div>
+                        </div>
+                    </div>
+                    <div class="hero-badge">
+                        <div>
+                            <div class="hero-badge-number">30+</div>
+                            <div class="hero-badge-label">Wisdom Tooth Surgeries</div>
+                        </div>
+                    </div>
+                    <div class="hero-badge">
+                        <div>
+                            <div class="hero-badge-number">100%</div>
+                            <div class="hero-badge-label">Patient Satisfaction</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-actions">
+                    <a href="tel:09036940356" class="btn-primary">
+                        <i class="fas fa-phone"></i>
+                        <span>Call Now</span>
+                    </a>
+
+                    <a href="#appointment" class="btn-secondary">
+                        <i class="fas fa-calendar"></i>
+                        <span>Book Appointment</span>
+                    </a>
+
+                    <a href="https://wa.me/919036940356?text=Hi, I'd like to book an appointment" target="_blank" class="btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>WhatsApp</span>
+                    </a>
+                </div>
+
+                <p class="hero-note">
+                    <i class="fas fa-shield-heart"></i>
+                    Fully sterilised instruments, digital X‑rays, and international hygiene protocols.
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header fade-up">
+                <div class="pill">
+                    <i class="fas fa-circle-info"></i>
+                    Why Tooth Story
+                </div>
+                <h2>World‑Class Dental Care, Right Next Door</h2>
+                <p>We combine advanced technology with a calm, friendly environment so every visit feels effortless.</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-copy fade-up">
+                    <h3>Welcome to Tooth Story Dental Clinic</h3>
+                    <p>
+                        Located in Electronic City, Tooth Story Dental Clinic is your trusted neighbourhood centre for complete oral health – from preventive cleaning and fillings to complex root canal and cosmetic smile design.
+                    </p>
+                    <p>
+                        Our experienced dentists take time to explain every procedure, treat only what’s needed, and make sure you feel relaxed and in control at every step.
+                    </p>
+
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-user-md"></i>
+                            </div>
+                            <div>
+                                <h4>Experienced Doctors</h4>
+                                <p>Senior dentists with years of clinical and surgical expertise.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-wand-magic-sparkles"></i>
+                            </div>
+                            <div>
+                                <h4>Painless Dentistry</h4>
+                                <p>Modern anaesthesia, gentle techniques, and comfort‑first care.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-shield-virus"></i>
+                            </div>
+                            <div>
+                                <h4>Hygiene First</h4>
+                                <p>Strict sterilisation, disposable consumables, and digital records.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-indian-rupee-sign"></i>
+                            </div>
+                            <div>
+                                <h4>Transparent Pricing</h4>
+                                <p>No hidden charges, clear estimates before every treatment.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-side fade-up">
+                    <div class="about-card">
+                        <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;">
+                            <div>
+                                <span style="font-size:0.78rem;color:var(--text-light);">Electronic City · Bengaluru</span>
+                                <h3 style="font-size:1.1rem;margin-top:0.15rem;">Tooth Story Dental Clinic</h3>
+                            </div>
+                            <span class="pill">
+                                <i class="fas fa-star"></i>
+                                5.0 Rating
+                            </span>
+                        </div>
+
+                        <p style="font-size:0.78rem;color:var(--text-light);margin-top:0.5rem;">
+                            “Very friendly doctor, clean clinic, and painless treatment. Highly recommended for families in the area.”
+                        </p>
+
+                        <div class="about-stats">
+                            <div class="about-stat">
+                                <strong>10+</strong>
+                                <span>Years of expertise</span>
+                            </div>
+                            <div class="about-stat">
+                                <strong>2,000+</strong>
+                                <span>Patients treated</span>
+                            </div>
+                            <div class="about-stat">
+                                <strong>59+</strong>
+                                <span>Root canals completed</span>
+                            </div>
+                            <div class="about-stat">
+                                <strong>30+</strong>
+                                <span>Wisdom tooth surgeries</span>
+                            </div>
+                        </div>
+
+                        <div style="margin-top:0.8rem;font-size:0.76rem;color:var(--text-light);display:flex;justify-content:space-between;align-items:center;gap:0.5rem;flex-wrap:wrap;">
+                            <span><i class="fas fa-location-dot"></i> Near Electronic City Phase 1 & Phase 2</span>
+                            <span><i class="fas fa-parking"></i> Easy parking available</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="section services">
+        <div class="container">
+            <div class="section-header fade-up">
+                <div class="pill">
+                    <i class="fas fa-tooth"></i>
+                    Treatments
+                </div>
+                <h2>Complete Dental Services Under One Roof</h2>
+                <p>From everyday care to advanced procedures, we’ve got your entire family covered.</p>
+            </div>
+
+            <div class="services-grid">
+                <article class="service-card fade-up">
+                    <div class="service-card-inner">
+                        <div class="service-icon">
+                            <i class="fas fa-tooth"></i>
+                        </div>
+                        <h3>Root Canal Treatment</h3>
+                        <p>Save your natural tooth with painless, single or multi‑sitting root canal using rotary technology.</p>
+                        <span class="service-tag">Most booked</span>
+                    </div>
+                </article>
+
+                <article class="service-card fade-up">
+                    <div class="service-card-inner">
+                        <div class="service-icon">
+                            <i class="fas fa-screwdriver-wrench"></i>
+                        </div>
+                        <h3>Tooth Extraction</h3>
+                        <p>Gentle removal of severely decayed or mobile teeth with proper post‑care guidance.</p>
+                        <span class="service-tag" style="background:rgba(34,197,94,0.07);color:#16a34a;">Quick relief</span>
+                    </div>
+                </article>
+
+                <article class="service-card fade-up">
+                    <div class="service-card-inner">
+                        <div class="service-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>Wisdom Tooth Surgery</h3>
+                        <p>Expert surgical removal of impacted wisdom teeth with minimal discomfort and fast healing.</p>
+                    </div>
+                </article>
+
+                <article class="service-card fade-up">
+                    <div class="service-card-inner">
+                        <div class="service-icon">
+                            <i class="fas fa-fill-drip"></i>
+                        </div>
+                        <h3>Dental Fillings</h3>
+                        <p>Tooth‑coloured composite fillings to restore cavities while keeping your smile natural.</p>
+                    </div>
+                </article>
+
+                <article class="service-card fade-up">
+                    <div class="service-card-inner">
+                        <div class="service-icon">
+                            <i class="fas fa-toothbrush"></i>
+                        </div>
+                        <h3>Cleaning & Polishing</h3>
+                        <p>Professional scaling and polishing to remove plaque, stains, and keep gums healthy.</p>
+                    </div>
+                </article>
+
+                <article class="service-card fade-up">
+                    <div class="service-card-inner">
+                        <div class="service-icon">
+                            <i class="fas fa-sparkles"></i>
+                        </div>
+                        <h3>Cosmetic Dentistry</h3>
+                        <p>Teeth whitening, veneers, and smile design for brighter, more confident selfies.</p>
+                    </div>
+                </article>
+
+                <article class="service-card fade-up">
+                    <div class="service-card-inner">
+                        <div class="service-icon">
+                            <i class="fas fa-children"></i>
+                        </div>
+                        <h3>Pediatric Dentistry</h3>
+                        <p>Kid‑friendly treatments with extra patience, explanations, and a gentle approach.</p>
+                    </div>
+                </article>
+
+                <article class="service-card fade-up">
+                    <div class="service-card-inner">
+                        <div class="service-icon">
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <h3>Braces, Implants & More</h3>
+                        <p>Aligners, orthodontic braces, dentures, and implant planning by specialists.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="section gallery">
+        <div class="container">
+            <div class="section-header fade-up">
+                <div class="pill">
+                    <i class="fas fa-image"></i>
+                    Clinic Tour
+                </div>
+                <h2>Step Into Our Space</h2>
+                <p>A modern, calming clinic designed to make every visit feel comfortable and stress‑free.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item fade-up">
+                    <img src="https://lh3.googleusercontent.com/p/AF1QipN9_G-lwTWvraLBrppc4WD2K3v-KiZCnoC5800v=s1360-w1360-h1020-rw" alt="Dental Chair" />
+                    <div class="gallery-overlay">
+                        <span>Ergonomic dental chairs for relaxed, longer sessions.</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-up">
+                    <img src="https://lh3.googleusercontent.com/p/AF1QipOmRkVZwm7chh9IMAHDgPomngAAE_VHKebc_3nV=s1360-w1360-h1020-rw" alt="Clinic Interior" />
+                    <div class="gallery-overlay">
+                        <span>Bright, minimal interiors that ease anxiety.</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-up">
+                    <img src="https://lh3.googleusercontent.com/p/AF1QipMFMbPY6E1NHzxyyIa2Clz_mi_G0TC0u7Pycsu4=s1360-w1360-h1020-rw" alt="Treatment Room" />
+                    <div class="gallery-overlay">
+                        <span>Dedicated treatment rooms for your privacy.</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-up">
+                    <img src="https://lh3.googleusercontent.com/p/AF1QipOPV9Vya6rh51ky29Dg4ONNh6_KALU6WVomdMky=s1360-w1360-h1020-rw" alt="Dental Equipment" />
+                    <div class="gallery-overlay">
+                        <span>Advanced equipment for accurate diagnosis.</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-up">
+                    <img src="https://lh3.googleusercontent.com/p/AF1QipN_6se8OK52S2zAIAqPGhrQNA-i7ncTmoKlikz5=s1360-w1360-h1020-rw" alt="Before and After" />
+                    <div class="gallery-overlay">
+                        <span>Transformative smile makeovers.</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-up">
+                    <img src="https://lh3.googleusercontent.com/p/AF1QipM1yhnmj2htXguo0KwaQ2SSs-4cAGYqzCIX5ayy=s1360-w1360-h1020-rw" alt="Dental Team" />
+                    <div class="gallery-overlay">
+                        <span>A friendly team that treats you like family.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section id="reviews" class="section reviews">
+        <div class="container">
+            <div class="section-header fade-up">
+                <div class="pill">
+                    <i class="fas fa-comment-dots"></i>
+                    Patient Stories
+                </div>
+                <h2>Loved By Families Across Electronic City</h2>
+                <p>Real experiences from patients who trusted us with their smiles.</p>
+            </div>
+
+            <div class="reviews-layout">
+                <div class="rating-card fade-up">
+                    <div class="rating-number">5.0</div>
+                    <div class="rating-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="rating-text">Based on 391+ Google reviews</div>
+
+                    <div class="rating-breakdown">
+                        <div class="rating-row">
+                            <span>5 star</span>
+                            <div class="rating-bar-track">
+                                <div class="rating-bar-fill" style="width:98%;"></div>
+                            </div>
+                            <span>386</span>
+                        </div>
+                        <div class="rating-row">
+                            <span>4 star</span>
+                            <div class="rating-bar-track">
+                                <div class="rating-bar-fill" style="width:1%;background:#d1d5db;"></div>
+                            </div>
+                            <span>1</span>
+                        </div>
+                        <div class="rating-row">
+                            <span>3 star</span>
+                            <div class="rating-bar-track">
+                                <div class="rating-bar-fill" style="width:1%;background:#d1d5db;"></div>
+                            </div>
+                            <span>1</span>
+                        </div>
+                        <div class="rating-row">
+                            <span>2 star</span>
+                            <div class="rating-bar-track">
+                                <div class="rating-bar-fill" style="width:0.5%;background:#d1d5db;"></div>
+                            </div>
+                            <span>1</span>
+                        </div>
+                        <div class="rating-row">
+                            <span>1 star</span>
+                            <div class="rating-bar-track">
+                                <div class="rating-bar-fill" style="width:0.5%;background:#d1d5db;"></div>
+                            </div>
+                            <span>2</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonials-grid">
+                    <article class="testimonial-card fade-up">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            “The doctor is very patient and explains everything clearly. The entire root canal was painless and comfortable. Definitely recommended.”
+                        </p>
+                        <p class="testimonial-author">– Software Engineer, Electronic City</p>
+                    </article>
+
+                    <article class="testimonial-card fade-up">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            “Very clean clinic and friendly staff. Took my parents here for dentures and the experience was smooth end‑to‑end.”
+                        </p>
+                        <p class="testimonial-author">– Resident, Electronic City Phase 1</p>
+                    </article>
+
+                    <article class="testimonial-card fade-up">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            “Best experience for my child. Doctor handled her very calmly and she is no longer scared of dentists.”
+                        </p>
+                        <p class="testimonial-author">– Parent, Neeladri Road</p>
+                    </article>
+
+                    <article class="testimonial-card fade-up">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            “Accurate diagnosis, no unnecessary procedures, and transparent pricing. I really appreciate the honesty.”
+                        </p>
+                        <p class="testimonial-author">– Working Professional, E‑City</p>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- APPOINTMENT + CONTACT -->
+    <section id="appointment" class="section appointment">
+        <div class="container">
+            <div class="section-header fade-up">
+                <div class="pill">
+                    <i class="fas fa-calendar-days"></i>
+                    Book Your Visit
+                </div>
+                <h2>Ready To Start Your Tooth Story?</h2>
+                <p>Share a few details and we’ll confirm your appointment over call or WhatsApp.</p>
+            </div>
+
+           <div class="appointment-grid">
+    <div class="appointment-card fade-up">
+        <h3>Quick Appointment Request</h3>
+        <form
+            class="appointment-form"
+            onsubmit="event.preventDefault(); sendWhatsAppAppointment();"
+        >
+            <div>
+                <label class="field-label" for="name">Full Name</label>
+                <input
+                    id="name"
+                    class="field-input"
+                    type="text"
+                    placeholder="Your name"
+                    required
+                />
+            </div>
+            <div>
+                <label class="field-label" for="phone">Mobile Number</label>
+                <input
+                    id="phone"
+                    class="field-input"
+                    type="tel"
+                    placeholder="10‑digit number"
+                    required
+                />
+            </div>
+            <div>
+                <label class="field-label" for="service">Service</label>
+                <select id="service" class="field-select">
+                    <option value="">Select treatment</option>
+                    <option>Tooth pain / Root canal</option>
+                    <option>Cleaning & polishing</option>
+                    <option>Filling / Cavity</option>
+                    <option>Wisdom tooth</option>
+                    <option>Braces / Aligners</option>
+                    <option>Children’s dental checkup</option>
+                    <option>Others</option>
+                </select>
+            </div>
+            <div>
+                <label class="field-label" for="date">Preferred Date</label>
+                <input id="date" class="field-input" type="date" />
+            </div>
+            <div class="full">
+                <label class="field-label" for="message">Anything we should know?</label>
+                <textarea
+                    id="message"
+                    class="field-textarea"
+                    placeholder="Short note about your concern"
+                ></textarea>
+            </div>
+            <div class="full" style="margin-top:0.2rem;">
+                <button
+                    type="submit"
+                    class="btn-primary"
+                    style="width:100%;justify-content:center;"
+                >
+                    <i class="fas fa-paper-plane"></i>
+                    <span>Submit Request</span>
+                </button>
+            </div>
+        </form>
+
+        <div class="appointment-footer">
+            <span><i class="fas fa-clock"></i> Same‑day slots for most weekday appointments.</span>
+            <span><i class="fas fa-shield-heart"></i> Your details stay private.</span>
+        </div>
+    </div>
+
+    <aside class="contact-card fade-up">
+        <h3 style="font-size:1.1rem;margin-bottom:0.8rem;">Visit or Contact Us</h3>
+
+        <div class="contact-row">
+            <div class="contact-icon">
+                <i class="fas fa-location-dot"></i>
+            </div>
+            <div>
+                <h4>Clinic Address</h4>
+                <p>Tooth Story Dental Clinic,<br />Electronic City, Bengaluru, Karnataka.</p>
+            </div>
+        </div>
+
+        <div class="contact-row">
+            <div class="contact-icon">
+                <i class="fas fa-clock"></i>
+            </div>
+            <div>
+                <h4>Timings</h4>
+                <p>Mon – Sun: 10:00 AM – 9:00 PM</p>
+            </div>
+        </div>
+
+        <div class="contact-row">
+            <div class="contact-icon">
+                <i class="fas fa-phone"></i>
+            </div>
+            <div>
+                <h4>Call or WhatsApp</h4>
+                <p>Phone: 90369 40356<br />WhatsApp: +91 90369 40356</p>
+            </div>
+        </div>
+
+        <div class="contact-row">
+            <div class="contact-icon">
+                <i class="fas fa-map-location-dot"></i>
+            </div>
+            <div>
+                <h4>Landmark</h4>
+                <p>Near major tech parks in Electronic City Phase 1 & 2.</p>
+            </div>
+        </div>
+
+        <div class="contact-actions">
+            <a
+                href="tel:09036940356"
+                class="btn-primary"
+                style="flex:1;justify-content:center;"
+            >
+                <i class="fas fa-phone"></i>
+                <span>Call Clinic</span>
+            </a>
+            <a
+                href="https://wa.me/919036940356?text=Hi, I'd like to book an appointment"
+                target="_blank"
+                class="btn-whatsapp"
+                style="flex:1;justify-content:center;"
+            >
+                <i class="fab fa-whatsapp"></i>
+                <span>Chat on WhatsApp</span>
+            </a>
+        </div>
+    </aside>
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="nav-logo-icon">
+                    <i class="fas fa-tooth"></i>
+                </div>
+                <div>
+                    <div class="nav-brand">
+                        <span>Tooth Story</span>
+                        <span>Dental Clinic · Electronic City</span>
+                    </div>
+                    <p>
+                        Gentle, modern dentistry with honest advice and transparent pricing for every member of your family.
+                    </p>
+                </div>
+            </div>
+
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Treatments</a></li>
+                    <li><a href="#reviews">Patient Reviews</a></li>
+                    <li><a href="#appointment">Book Appointment</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Connect</h4>
+                <ul>
+                    <li>
+                        <a href="tel:09036940356"><i class="fas fa-phone"></i> 90369 40356</a>
+                    </li>
+                    <li>
+                        <a
+                            href="https://wa.me/919036940356?text=Hi, I'd like to book an appointment"
+                            target="_blank"
+                            ><i class="fab fa-whatsapp"></i> WhatsApp Us</a
+                        >
+                    </li>
+                    <li
+                        ><span><i class="fas fa-clock"></i> 10:00 AM – 9:00 PM (All days)</span
+                        ></li
+                    >
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span
+                >© <span id="year"></span> Tooth Story Dental Clinic. All rights
+                reserved.</span
+            >
+            <span>Made with care in Electronic City, Bengaluru.</span>
+        </div>
+    </div>
+</footer>
+
+<!-- JS: mobile menu, year, scroll animation + WhatsApp form -->
+<script>
+    // current year
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // mobile nav toggle
+    const hamburger = document.getElementById("hamburger");
+    const mobileMenu = document.getElementById("mobileMenu");
+
+    if (hamburger && mobileMenu) {
+        hamburger.addEventListener("click", () => {
+            const isOpen = mobileMenu.style.display === "block";
+            mobileMenu.style.display = isOpen ? "none" : "block";
+            hamburger.classList.toggle("is-open");
+        });
+
+        document.querySelectorAll(".mobile-link").forEach((link) => {
+            link.addEventListener("click", () => {
+                mobileMenu.style.display = "none";
+                hamburger.classList.remove("is-open");
+            });
+        });
+    }
+
+    // scroll animation
+    const observer = new IntersectionObserver(
+        (entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("is-visible");
+                    observer.unobserve(entry.target);
+                }
+            });
+        },
+        { threshold: 0.16 }
+    );
+
+    document.querySelectorAll(".fade-up").forEach((el) => observer.observe(el));
+
+    // WhatsApp appointment handler
+    function sendWhatsAppAppointment() {
+        const name = document.getElementById("name")?.value.trim() || "";
+        const phone = document.getElementById("phone")?.value.trim() || "";
+        const service =
+            document.getElementById("service")?.value || "Not specified";
+        const date = document.getElementById("date")?.value || "Not specified";
+        const message =
+            document.getElementById("message")?.value.trim() || "Not provided";
+
+        if (!name || !phone) {
+            alert("Please fill your name and mobile number.");
+            return;
+        }
+
+        const clinicNumber = "919036940356"; // WhatsApp number in international format (without +)
+        const text =
+            "New Appointment Request%0A%0A" +
+            "Name: " +
+            encodeURIComponent(name) +
+            "%0A" +
+            "Mobile: " +
+            encodeURIComponent(phone) +
+            "%0A" +
+            "Service: " +
+            encodeURIComponent(service) +
+            "%0A" +
+            "Preferred Date: " +
+            encodeURIComponent(date) +
+            "%0A" +
+            "Notes: " +
+            encodeURIComponent(message);
+
+        const waUrl = "https://wa.me/" + clinicNumber + "?text=" + text;
+        window.open(waUrl, "_blank");
+    }
+</script>
+</body>
+</html>
